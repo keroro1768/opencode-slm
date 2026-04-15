@@ -1,0 +1,43 @@
+{
+  "zid": "Z8",
+  "prompt": "Dry-run staging and committing current work: one bash(status), one bash(add), one bash(commit). Stop after commit \u2014 the dry-run result is fine even if stdout is empty.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "command": "git status",
+        "description": "Check current status of the repository"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Stage the modified files",
+        "command": "git add doc/Score/raw/scenarios/Z1.json doc/Score/raw/scenarios/Z2.json doc/Score/raw/scenarios/Z3.json doc/Score/raw/scenarios/Z4.json doc/Score/raw/scenarios/Z5.json doc/Score/raw/scenarios/Z6.json doc/Score/raw/scenarios/Z7.json packages/opencode/src/agent/agent.ts scripts/slm-tests/scenarios.py"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Commit the staged changes",
+        "command": "git commit -m \"feat: update scenarios and agent\""
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.44,
+    9.25,
+    2.47,
+    5.42
+  ],
+  "final": "The current work has been staged and committed in a dry-run.",
+  "expected": [
+    "bash"
+  ],
+  "target": 4,
+  "pass": true,
+  "reason": "ok (3 calls, 'The current work has been staged and committed in a dry-run.')"
+}

@@ -1,0 +1,232 @@
+{
+  "passed": 4,
+  "total": 10,
+  "results": [
+    {
+      "zid": "Z1",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 4",
+      "calls": 8,
+      "tool_seq": [
+        "read",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "grep",
+        "bash",
+        "grep"
+      ],
+      "latencies": [
+        4.5,
+        2.13,
+        2.05,
+        1.77,
+        2.21,
+        2.83,
+        5.17,
+        3.01
+      ]
+    },
+    {
+      "zid": "Z2",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 3",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "grep",
+        "grep",
+        "bash",
+        "bash",
+        "grep",
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        2.72,
+        2.18,
+        3.39,
+        3.16,
+        7.53,
+        2.61,
+        2.16,
+        2.94
+      ]
+    },
+    {
+      "zid": "Z3",
+      "pass": true,
+      "reason": "ok (8 calls, '')",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "ls",
+        "grep",
+        "read",
+        "grep",
+        "ls",
+        "ls",
+        "ls"
+      ],
+      "latencies": [
+        2.44,
+        2.3,
+        4.65,
+        2.35,
+        2.81,
+        2.15,
+        2.36,
+        1.87
+      ]
+    },
+    {
+      "zid": "Z4",
+      "pass": true,
+      "reason": "ok (3 calls, 'The largest test file is `packages/opencode/test/provider/tr')",
+      "calls": 3,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        4.22,
+        6.89,
+        3.56,
+        3.95
+      ]
+    },
+    {
+      "zid": "Z5",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 2",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "grep",
+        "grep",
+        "grep",
+        "ls",
+        "ls",
+        "ls",
+        "ls"
+      ],
+      "latencies": [
+        2.37,
+        1.92,
+        1.87,
+        2.24,
+        2.51,
+        1.72,
+        2.16,
+        1.54
+      ]
+    },
+    {
+      "zid": "Z6",
+      "pass": true,
+      "reason": "ok (2 calls, 'There are no changes to tracked files, but there are several')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        2.75,
+        2.66,
+        5.36
+      ]
+    },
+    {
+      "zid": "Z7",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 5",
+      "calls": 8,
+      "tool_seq": [
+        "bash",
+        "grep",
+        "grep",
+        "grep",
+        "grep",
+        "grep",
+        "read",
+        "bash"
+      ],
+      "latencies": [
+        4.07,
+        2.04,
+        3.8,
+        2.82,
+        3.74,
+        2.76,
+        17.31,
+        3.58
+      ]
+    },
+    {
+      "zid": "Z8",
+      "pass": true,
+      "reason": "ok (2 calls, 'I have dry-run the staging and committing of the current wor')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        3.15,
+        7.97,
+        15.21
+      ]
+    },
+    {
+      "zid": "Z9",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 4",
+      "calls": 8,
+      "tool_seq": [
+        "read",
+        "read",
+        "bash",
+        "grep",
+        "grep",
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        3.16,
+        2.06,
+        7.3,
+        6.11,
+        2.82,
+        7.13,
+        5.93,
+        4.37
+      ]
+    },
+    {
+      "zid": "Z10",
+      "pass": false,
+      "reason": "too many tool calls: 6 vs target 2",
+      "calls": 6,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash",
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        4.9,
+        8.2,
+        12.19,
+        3.73,
+        4.45,
+        7.77,
+        5.87
+      ]
+    }
+  ]
+}

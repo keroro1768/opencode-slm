@@ -1,0 +1,84 @@
+{
+  "zid": "Z7",
+  "prompt": "Give a 3-step plan for switching this repo from using @ai-sdk/google to a custom wrapper. Read before planning.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "description": "List files and directories to get an overview of the project structure.",
+        "command": "find . -maxdepth 2 -not -path '*/.*'"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "@ai-sdk/google"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "from '@ai-sdk/google'"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "google\\("
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "glob": "**/package.json",
+        "pattern": "@ai-sdk/google"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "@ai-sdk/google",
+        "glob": "packages/opencode/**/*"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "packages/opencode/src/provider/provider.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Find the line number where createGoogleGenerativeAI is used.",
+        "command": "grep -n \"createGoogleGenerativeAI\" packages/opencode/src/provider/provider.ts"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.07,
+    2.04,
+    3.8,
+    2.82,
+    3.74,
+    2.76,
+    17.31,
+    3.58
+  ],
+  "final": "",
+  "expected": [
+    "grep",
+    "read"
+  ],
+  "target": 5,
+  "pass": false,
+  "reason": "too many tool calls: 8 vs target 5"
+}

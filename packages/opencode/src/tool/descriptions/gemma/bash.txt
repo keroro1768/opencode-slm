@@ -1,0 +1,10 @@
+Run a shell command.
+
+Args:
+- command: the shell command
+- description: one short sentence on intent
+
+Rule: never run destructive commands unasked.
+
+Example:
+  bash({command: "bun test", description: "run tests"})

@@ -1,0 +1,25 @@
+{
+  "zid": "Z6",
+  "prompt": "Run git diff and summarise any uncommitted changes in 1 sentence.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Get uncommitted changes summary and details",
+        "command": "git diff --stat && git diff"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    8.27,
+    6.79
+  ],
+  "final": "Uncommitted changes include updates to multiple test scenarios in `doc/Score/raw/scenarios/`, additions to `packages/opencode/src/agent/agent.ts`, and modifications to prompt and test scripts.",
+  "expected": [
+    "bash"
+  ],
+  "target": 3,
+  "pass": true,
+  "reason": "ok (1 calls, 'Uncommitted changes include updates to multiple test scenari')"
+}

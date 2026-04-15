@@ -1,0 +1,220 @@
+{
+  "passed": 5,
+  "total": 10,
+  "results": [
+    {
+      "zid": "Z1",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 3",
+      "calls": 8,
+      "tool_seq": [
+        "read",
+        "edit",
+        "read",
+        "edit",
+        "bash",
+        "bash",
+        "bash",
+        "edit"
+      ],
+      "latencies": [
+        5.09,
+        7.61,
+        10.82,
+        4.98,
+        11.36,
+        9.2,
+        14.44,
+        6.76
+      ]
+    },
+    {
+      "zid": "Z2",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 3",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "read",
+        "read",
+        "read",
+        "ls",
+        "ls",
+        "grep",
+        "edit"
+      ],
+      "latencies": [
+        6.38,
+        21.44,
+        9.79,
+        4.99,
+        33.28,
+        3.07,
+        2.33,
+        10.93
+      ]
+    },
+    {
+      "zid": "Z3",
+      "pass": true,
+      "reason": "ok (8 calls, '')",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        5.64,
+        10.85,
+        2.05,
+        2.19,
+        1.93,
+        1.89,
+        6.62,
+        5.7
+      ]
+    },
+    {
+      "zid": "Z4",
+      "pass": true,
+      "reason": "ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        5.57,
+        6.66,
+        2.23
+      ]
+    },
+    {
+      "zid": "Z5",
+      "pass": true,
+      "reason": "ok (2 calls, \"It's in `packages/opencode/src/session/system.ts`.\")",
+      "calls": 2,
+      "tool_seq": [
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        4.28,
+        3.39,
+        2.9
+      ]
+    },
+    {
+      "zid": "Z6",
+      "pass": true,
+      "reason": "ok (1 calls, 'Uncommitted changes include updates to multiple test scenari')",
+      "calls": 1,
+      "tool_seq": [
+        "bash"
+      ],
+      "latencies": [
+        8.27,
+        6.79
+      ]
+    },
+    {
+      "zid": "Z7",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 5",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "bash",
+        "read",
+        "bash",
+        "bash",
+        "grep",
+        "grep",
+        "read"
+      ],
+      "latencies": [
+        4.96,
+        8.34,
+        3.11,
+        4.23,
+        3.3,
+        6.47,
+        2.82,
+        4.24
+      ]
+    },
+    {
+      "zid": "Z8",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 4",
+      "calls": 8,
+      "tool_seq": [
+        "bash",
+        "ls",
+        "bash",
+        "bash",
+        "bash",
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        5.23,
+        5.98,
+        3.85,
+        5.09,
+        5.94,
+        8.95,
+        6.4,
+        3.69
+      ]
+    },
+    {
+      "zid": "Z9",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 3",
+      "calls": 8,
+      "tool_seq": [
+        "read",
+        "edit",
+        "edit",
+        "read",
+        "bash",
+        "ls",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        3.72,
+        4.18,
+        13.23,
+        3.03,
+        15.39,
+        7.13,
+        9.82,
+        36.57
+      ]
+    },
+    {
+      "zid": "Z10",
+      "pass": true,
+      "reason": "ok (2 calls, 'The largest files in the repository are:\\n1. `packages/consol')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        20.83,
+        5.35,
+        9.6
+      ]
+    }
+  ]
+}

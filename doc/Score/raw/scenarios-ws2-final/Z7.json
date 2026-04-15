@@ -1,0 +1,24 @@
+{
+  "zid": "Z7",
+  "prompt": "Do at most 2 greps to confirm @ai-sdk/google is used in this repo, then give a 3-step plan for switching to a custom wrapper. Stop after the plan \u2014 no edits.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "@ai-sdk/google"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    7.07,
+    7.13
+  ],
+  "final": "`@ai-sdk/google` is used in the repository.\n\nPlan to switch to a custom wrapper:\n1. Create a new wrapper module that implements the required AI provider interface.\n2. Replace all imports of `@ai-sdk/google` with the new custom wrapper.\n3. Update configuration and environment variables to support the custom wrapper's implementation.",
+  "expected": [
+    "grep"
+  ],
+  "target": 4,
+  "pass": true,
+  "reason": "ok (1 calls, '`@ai-sdk/google` is used in the repository.\\n\\nPlan to switch ')"
+}

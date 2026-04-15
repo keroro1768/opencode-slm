@@ -1,0 +1,84 @@
+{
+  "zid": "Z2",
+  "prompt": "Fix the typo 'recieve' in any markdown file in this repo.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "recieve",
+        "glob": "**/*.md"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "doc/SLM/06-verification.md"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "doc/Score/04-scenarios-results.md"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "doc/Score/00-test-plan.md"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "/repo"
+      },
+      "ok": false
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "."
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "glob": "README.md",
+        "pattern": "recieve"
+      },
+      "ok": true
+    },
+    {
+      "tool": "edit",
+      "args": {
+        "file_path": "doc/SLM/06-verification.md",
+        "old_string": "(says \"recieve\")",
+        "new_string": "(says \"receive\")"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    6.38,
+    21.44,
+    9.79,
+    4.99,
+    33.28,
+    3.07,
+    2.33,
+    10.93
+  ],
+  "final": "",
+  "expected": [
+    "grep",
+    "edit"
+  ],
+  "target": 3,
+  "pass": false,
+  "reason": "too many tool calls: 8 vs target 3"
+}

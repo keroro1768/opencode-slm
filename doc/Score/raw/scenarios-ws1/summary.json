@@ -1,0 +1,230 @@
+{
+  "passed": 5,
+  "total": 10,
+  "results": [
+    {
+      "zid": "Z1",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 4",
+      "calls": 8,
+      "tool_seq": [
+        "read",
+        "grep",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "bash",
+        "grep"
+      ],
+      "latencies": [
+        8.82,
+        2.09,
+        4.41,
+        1.96,
+        1.96,
+        2.07,
+        4.64,
+        6.17
+      ]
+    },
+    {
+      "zid": "Z2",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 3",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "grep",
+        "read",
+        "read",
+        "grep",
+        "bash",
+        "bash",
+        "grep"
+      ],
+      "latencies": [
+        3.2,
+        11.11,
+        3.67,
+        6.5,
+        17.14,
+        5.7,
+        2.65,
+        11.88
+      ]
+    },
+    {
+      "zid": "Z3",
+      "pass": true,
+      "reason": "ok (8 calls, '')",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "grep",
+        "read"
+      ],
+      "latencies": [
+        5.38,
+        4.04,
+        1.94,
+        2.18,
+        2.0,
+        2.15,
+        3.04,
+        3.95
+      ]
+    },
+    {
+      "zid": "Z4",
+      "pass": true,
+      "reason": "ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        8.73,
+        7.72,
+        2.28
+      ]
+    },
+    {
+      "zid": "Z5",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 2",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "read",
+        "grep",
+        "grep",
+        "bash",
+        "bash",
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        4.29,
+        5.39,
+        5.11,
+        7.78,
+        3.07,
+        4.53,
+        6.87,
+        2.35
+      ]
+    },
+    {
+      "zid": "Z6",
+      "pass": true,
+      "reason": "ok (3 calls, 'Uncommitted changes include adding support for the Gemma mod')",
+      "calls": 3,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        4.43,
+        2.14,
+        6.05,
+        3.03
+      ]
+    },
+    {
+      "zid": "Z7",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 5",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "grep",
+        "grep",
+        "read",
+        "bash",
+        "bash",
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        2.73,
+        3.04,
+        3.29,
+        3.42,
+        4.51,
+        2.99,
+        4.73,
+        2.96
+      ]
+    },
+    {
+      "zid": "Z8",
+      "pass": true,
+      "reason": "ok (4 calls, 'The changes have been staged (excluding log files) and commi')",
+      "calls": 4,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        5.37,
+        16.6,
+        8.33,
+        11.93,
+        9.39
+      ]
+    },
+    {
+      "zid": "Z9",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 4",
+      "calls": 8,
+      "tool_seq": [
+        "read",
+        "read",
+        "grep",
+        "bash",
+        "bash",
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        4.28,
+        6.84,
+        3.66,
+        4.84,
+        5.83,
+        5.18,
+        3.8,
+        7.73
+      ]
+    },
+    {
+      "zid": "Z10",
+      "pass": true,
+      "reason": "ok (3 calls, 'The top 5 files larger than 500 lines are:\\n- `./packages/con')",
+      "calls": 3,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        7.84,
+        5.28,
+        7.49,
+        10.37
+      ]
+    }
+  ]
+}

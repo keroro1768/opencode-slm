@@ -1,0 +1,10 @@
+Search file contents with a regex (ripgrep).
+
+Args:
+- pattern: regex
+- glob: optional path filter, e.g. "*.ts"
+
+Rule: if two greps in a row return 0 matches, stop and report "not found".
+
+Example:
+  grep({pattern: "\\bfoo\\b", glob: "**/*.ts"})

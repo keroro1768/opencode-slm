@@ -1,0 +1,27 @@
+== WS1 prompt ==
+  FAIL  S1.1  gemma.txt exists
+scripts/slm-tests/structural.sh: line 16: packages/opencode/src/session/prompt/gemma.txt: No such file or directory
+  FAIL  S1.2  gemma.txt <= 4096 bytes
+  FAIL  S1.3  gemma.txt has bugfix/feature/refactor/review
+  FAIL  S1.4  system.ts has gemma branch
+  FAIL  S1.5  compaction.gemma.txt exists
+== WS2 tool surface ==
+  FAIL  S2.1  gemma-default agent
+  FAIL  S2.3  descriptions/gemma dir
+  FAIL  S2.4  9 short desc files
+== WS3 skills ==
+  FAIL  S3.slm-bugfix  SKILL.md for slm-bugfix
+  FAIL  S3.slm-feature  SKILL.md for slm-feature
+  FAIL  S3.slm-refactor  SKILL.md for slm-refactor
+  FAIL  S3.slm-review  SKILL.md for slm-review
+  FAIL  S3.slm-explore  SKILL.md for slm-explore
+  FAIL  S3.slm-commit  SKILL.md for slm-commit
+  FAIL  S3.4  slm-explore agent
+  FAIL  S3.5  slm-plan agent
+== WS4 guardrails ==
+  FAIL  S4.1  transform.ts gemma branch
+  FAIL  S4.2  gemma-guardrails.ts exists
+  FAIL  S4.3  truncate.ts gemma branch
+  FAIL  S4.4  llm.ts retry wrapper
+---
+structural: 0/20

@@ -1,0 +1,34 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "*   Question: \"What is 2+2?\"\n    *   Constraint: \"Answer in \u003c= 3 words.\"\n\n    *   2 + 2 = 4.\n\n    *   \"4\" (1 word) - Valid.\n    *   \"It is 4\" (3 words) - Valid.\n    *   \"Two plus two is four\" (5 words) - Invalid.\n    *   \"The answer is 4\" (4 words) - Invalid.\n\n    *   \"4\" is the most concise.",
+            "thought": true
+          },
+          {
+            "text": "4"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 1,
+    "totalTokenCount": 131,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 117
+  },
+  "modelVersion": "gemma-4-31b-it",
+  "responseId": "TnTeaerWKcuA0-kPq5a6mAs"
+}

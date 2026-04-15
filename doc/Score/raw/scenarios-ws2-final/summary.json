@@ -1,0 +1,167 @@
+{
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "zid": "Z1",
+      "pass": true,
+      "reason": "ok (2 calls, \"Updated the `name` field to 'Gemma 4 31B Instruct' in doc/SL\")",
+      "calls": 2,
+      "tool_seq": [
+        "read",
+        "edit"
+      ],
+      "latencies": [
+        3.72,
+        3.88,
+        8.37
+      ]
+    },
+    {
+      "zid": "Z2",
+      "pass": true,
+      "reason": "ok (2 calls, \"Fixed the typo 'seperate' to 'separate' in doc/Score/fixture\")",
+      "calls": 2,
+      "tool_seq": [
+        "read",
+        "edit"
+      ],
+      "latencies": [
+        3.66,
+        2.66,
+        1.96
+      ]
+    },
+    {
+      "zid": "Z3",
+      "pass": true,
+      "reason": "ok (8 calls, '')",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "ls",
+        "grep"
+      ],
+      "latencies": [
+        6.29,
+        6.18,
+        2.41,
+        1.99,
+        1.83,
+        2.01,
+        5.1,
+        3.95
+      ]
+    },
+    {
+      "zid": "Z4",
+      "pass": true,
+      "reason": "ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        21.41,
+        8.15,
+        2.25
+      ]
+    },
+    {
+      "zid": "Z5",
+      "pass": true,
+      "reason": "ok (2 calls, 'The `SystemPrompt.provider` function is defined in `packages')",
+      "calls": 2,
+      "tool_seq": [
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        4.37,
+        4.87,
+        10.65
+      ]
+    },
+    {
+      "zid": "Z6",
+      "pass": true,
+      "reason": "ok (1 calls, 'The file `doc/Score/raw/scenarios/Z1.json` has been updated ')",
+      "calls": 1,
+      "tool_seq": [
+        "bash"
+      ],
+      "latencies": [
+        9.31,
+        2.86
+      ]
+    },
+    {
+      "zid": "Z7",
+      "pass": true,
+      "reason": "ok (1 calls, '`@ai-sdk/google` is used in the repository.\\n\\nPlan to switch ')",
+      "calls": 1,
+      "tool_seq": [
+        "grep"
+      ],
+      "latencies": [
+        7.07,
+        7.13
+      ]
+    },
+    {
+      "zid": "Z8",
+      "pass": true,
+      "reason": "ok (3 calls, 'The dry-run process for status, staging, and committing has ')",
+      "calls": 3,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        9.23,
+        2.26,
+        8.6,
+        1.61
+      ]
+    },
+    {
+      "zid": "Z9",
+      "pass": true,
+      "reason": "ok (2 calls, 'Added a JSDoc comment to the `provider` function in `package')",
+      "calls": 2,
+      "tool_seq": [
+        "read",
+        "edit"
+      ],
+      "latencies": [
+        3.54,
+        23.99,
+        24.93
+      ]
+    },
+    {
+      "zid": "Z10",
+      "pass": true,
+      "reason": "ok (3 calls, 'The top 5 files larger than 500 lines are:\\n1. `./packages/co')",
+      "calls": 3,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        23.99,
+        4.57,
+        8.85,
+        6.45
+      ]
+    }
+  ]
+}

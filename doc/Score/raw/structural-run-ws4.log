@@ -1,0 +1,26 @@
+== WS1 prompt ==
+  PASS  S1.1  gemma.txt exists
+  PASS  S1.2  gemma.txt <= 4096 bytes
+  PASS  S1.3  gemma.txt has bugfix/feature/refactor/review
+  PASS  S1.4  system.ts has gemma branch
+  PASS  S1.5  compaction.gemma.txt exists
+== WS2 tool surface ==
+  PASS  S2.1  gemma-default agent
+  PASS  S2.3  descriptions/gemma dir
+  PASS  S2.4  9 short desc files
+== WS3 skills ==
+  PASS  S3.slm-bugfix  SKILL.md for slm-bugfix
+  PASS  S3.slm-feature  SKILL.md for slm-feature
+  PASS  S3.slm-refactor  SKILL.md for slm-refactor
+  PASS  S3.slm-review  SKILL.md for slm-review
+  PASS  S3.slm-explore  SKILL.md for slm-explore
+  PASS  S3.slm-commit  SKILL.md for slm-commit
+  PASS  S3.4  slm-explore agent
+  PASS  S3.5  slm-plan agent
+== WS4 guardrails ==
+  PASS  S4.1  transform.ts gemma branch
+  PASS  S4.2  gemma-guardrails.ts exists
+  PASS  S4.3  truncate.ts gemma branch
+  PASS  S4.4  llm.ts retry wrapper
+---
+structural: 20/20

@@ -1,0 +1,25 @@
+{
+  "zid": "Z6",
+  "prompt": "Run git diff and summarise any uncommitted changes in 1 sentence.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "description": "get uncommitted changes",
+        "command": "git diff"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    3.54,
+    2.83
+  ],
+  "final": "The file `doc/Score/raw/scenarios/Z1.json` has been updated with a new prompt and tool trace.",
+  "expected": [
+    "bash"
+  ],
+  "target": 3,
+  "pass": true,
+  "reason": "ok (1 calls, 'The file `doc/Score/raw/scenarios/Z1.json` has been updated ')"
+}

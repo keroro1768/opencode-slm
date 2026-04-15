@@ -1,0 +1,35 @@
+{
+  "zid": "Z9",
+  "prompt": "In packages/opencode/src/session/system.ts, insert a JSDoc line above the `export function provider` line. Do it by replacing `export function provider(model: Provider.Model) {` with `/** Returns the prompt list for a model. */\\n  export function provider(model: Provider.Model) {`. One edit, then stop.",
+  "tool_trace": [
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "packages/opencode/src/session/system.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "edit",
+      "args": {
+        "old_string": "export function provider(model: Provider.Model) {",
+        "new_string": "/** Returns the prompt list for a model. */\n  export function provider(model: Provider.Model) {",
+        "file_path": "packages/opencode/src/session/system.ts"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    3.87,
+    33.36,
+    7.75
+  ],
+  "final": "I have added the JSDoc comment above the `provider` function in `packages/opencode/src/session/system.ts`.",
+  "expected": [
+    "read",
+    "edit"
+  ],
+  "target": 3,
+  "pass": true,
+  "reason": "ok (2 calls, 'I have added the JSDoc comment above the `provider` function')"
+}

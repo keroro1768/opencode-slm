@@ -1,0 +1,10 @@
+Create a new file. Fails if the file already exists.
+
+Args:
+- file_path: absolute path
+- content: full file content
+
+Rule: use edit if the file already exists.
+
+Example:
+  write({file_path: "/repo/src/new.ts", content: "export const x=1\n"})

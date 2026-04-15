@@ -1,0 +1,10 @@
+== Z1 == In doc/SLM/05-config.md, change the value of the `name` field from 'Ge
+  PASS ¡X ok (2 calls, "Changed 'Gemma 4 31B IT' to 'Gemma 4 31B Instruct' in doc/SL")
+== Z2 == Find any occurrence of 'recieve' in a markdown file and fix it to 'rec
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z3 == Add a --dry-run flag to the opencode commit command. You can just show
+  PASS ¡X ok (8 calls, '')
+== Z9 == In packages/opencode/src/session/system.ts, insert a JSDoc line above 
+  PASS ¡X ok (2 calls, 'Added JSDoc documentation to the `provider` function in `pac')
+---
+scenarios: 3/4

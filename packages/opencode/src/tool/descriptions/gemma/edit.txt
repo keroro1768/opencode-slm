@@ -1,0 +1,11 @@
+Replace text in a file.
+
+Args:
+- file_path: absolute path
+- old_string: exact text to find (must appear once)
+- new_string: replacement
+
+Rule: Read the file in this turn before editing.
+
+Example:
+  edit({file_path: "/repo/src/a.ts", old_string: "let x=1", new_string: "let x=2"})

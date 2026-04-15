@@ -1,0 +1,48 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The user wants to edit a file named `/a.ts`.\nThe goal is to change the text `let x=1` to `let x=2`.\nI should use the `edit` tool.\n\nParameters for `edit`:\n- `file_path`: `/a.ts`\n- `old_string`: `let x=1`\n- `new_string`: `let x=2",
+            "thought": true
+          },
+          {
+            "text": "`",
+            "thought": true
+          },
+          {
+            "functionCall": {
+              "name": "edit",
+              "args": {
+                "old_string": "let x=1",
+                "new_string": "let x=2",
+                "file_path": "/a.ts"
+              },
+              "id": "iclgwcpi"
+            },
+            "thoughtSignature": "EiYKJGUyNDgzMGE3LTVjZDYtNDJmZS05OThiLWVlNTM5ZTcyYjljMw=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0,
+      "finishMessage": "Model generated function call(s)."
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 98,
+    "candidatesTokenCount": 41,
+    "totalTokenCount": 227,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 98
+      }
+    ],
+    "thoughtsTokenCount": 88
+  },
+  "modelVersion": "gemma-4-31b-it",
+  "responseId": "U3TeaZaYGtvv2roPk4yokAY"
+}

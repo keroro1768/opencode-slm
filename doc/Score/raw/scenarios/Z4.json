@@ -1,0 +1,43 @@
+{
+  "zid": "Z4",
+  "prompt": "Tests in this repo live under packages/*/test. Find the largest test file and tell me its path.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "command": "find packages/*/test -type f -exec du -b {} + | sort -nr | head -n 1",
+        "description": "Find the largest file in packages/*/test directories."
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "command": "find packages/*/test -type f | head -n 20",
+        "description": "List some files in packages/*/test to see common extensions."
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "command": "find packages/*/test -type f -name \"*.test.ts\" -exec du -b {} + | sort -nr | head -n 1",
+        "description": "Find the largest .test.ts file in packages/*/test directories."
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.22,
+    6.89,
+    3.56,
+    3.95
+  ],
+  "final": "The largest test file is `packages/opencode/test/provider/transform.test.ts`.",
+  "expected": [
+    "bash_or_grep"
+  ],
+  "target": 5,
+  "pass": true,
+  "reason": "ok (3 calls, 'The largest test file is `packages/opencode/test/provider/tr')"
+}

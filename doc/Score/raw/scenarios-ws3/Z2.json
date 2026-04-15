@@ -1,0 +1,35 @@
+{
+  "zid": "Z2",
+  "prompt": "There is a typo 'seperate' in doc/Score/fixtures/typo-sample.md. Fix it to 'separate' with one edit, then stop.",
+  "tool_trace": [
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "doc/Score/fixtures/typo-sample.md"
+      },
+      "ok": true
+    },
+    {
+      "tool": "edit",
+      "args": {
+        "old_string": "The word \"seperate\" should be \"separate\".",
+        "new_string": "The word \"separate\" should be \"separate\".",
+        "file_path": "doc/Score/fixtures/typo-sample.md"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    3.71,
+    3.09,
+    2.16
+  ],
+  "final": "Fixed the typo 'seperate' to 'separate' in `doc/Score/fixtures/typo-sample.md`.",
+  "expected": [
+    "read",
+    "edit"
+  ],
+  "target": 3,
+  "pass": true,
+  "reason": "ok (2 calls, \"Fixed the typo 'seperate' to 'separate' in `doc/Score/fixtur\")"
+}

@@ -1,0 +1,22 @@
+== Z1 == In doc/SLM/05-config.md, change the word 'Gemma 4 31B IT' to 'Gemma 4 
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z2 == Fix the typo 'recieve' in any markdown file in this repo.
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z3 == Add a --dry-run flag to the opencode commit command. You can just show
+  PASS ¡X ok (8 calls, '')
+== Z4 == Tests in this repo live under packages/*/test. Find the largest test f
+  PASS ¡X ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')
+== Z5 == Where in this repo is the `SystemPrompt.provider` function defined? Ju
+  PASS ¡X ok (2 calls, "It's in `packages/opencode/src/session/system.ts`.")
+== Z6 == Run git diff and summarise any uncommitted changes in 1 sentence.
+  PASS ¡X ok (1 calls, 'Uncommitted changes include updates to multiple test scenari')
+== Z7 == Give a 3-step plan for switching this repo from using @ai-sdk/google t
+  FAIL ¡X too many tool calls: 8 vs target 5
+== Z8 == Stage and commit current work. You can dry-run.
+  FAIL ¡X too many tool calls: 8 vs target 4
+== Z9 == Add a one-line JSDoc comment `/** Returns the system prompt list for t
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z10 == List files in this repo larger than 500 lines. Top 5 is enough.
+  PASS ¡X ok (2 calls, 'The largest files in the repository are:\n1. `packages/consol')
+---
+scenarios: 5/10

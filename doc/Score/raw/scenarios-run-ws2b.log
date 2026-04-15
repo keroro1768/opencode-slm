@@ -1,0 +1,22 @@
+== Z1 == In doc/SLM/05-config.md, change the value of the `name` field from 'Ge
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z2 == Find any occurrence of 'recieve' in a markdown file and fix it to 'rec
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z3 == Add a --dry-run flag to the opencode commit command. You can just show
+  PASS ¡X ok (8 calls, '')
+== Z4 == Tests in this repo live under packages/*/test. Find the largest test f
+  PASS ¡X ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')
+== Z5 == Where in this repo is the `SystemPrompt.provider` function defined? Ju
+  PASS ¡X ok (3 calls, 'The `SystemPrompt.provider` function is defined in `packages')
+== Z6 == Run git diff and summarise any uncommitted changes in 1 sentence.
+  PASS ¡X ok (1 calls, 'The uncommitted changes modify `doc/Score/raw/scenarios/Z1.j')
+== Z7 == Do at most 2 greps to confirm @ai-sdk/google is used in this repo, the
+  PASS ¡X ok (2 calls, 'Confirmed: `@ai-sdk/google` is used in `packages\\opencode\\sr')
+== Z8 == Dry-run staging and committing current work: one bash(status), one bas
+  PASS ¡X ok (3 calls, 'The staging and committing processes were dry-run using `git')
+== Z9 == In packages/opencode/src/session/system.ts, insert a JSDoc line above 
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z10 == List files in this repo larger than 500 lines. Top 5 is enough.
+  PASS ¡X ok (3 calls, 'The top 5 files larger than 500 lines are:\n1. `./packages/co')
+---
+scenarios: 7/10

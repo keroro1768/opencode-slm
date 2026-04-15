@@ -1,0 +1,43 @@
+{
+  "zid": "Z6",
+  "prompt": "Run git diff and summarise any uncommitted changes in 1 sentence.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "description": "get summary of uncommitted changes",
+        "command": "git diff --stat"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "get detailed uncommitted changes",
+        "command": "git diff"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "check specific file changes",
+        "command": "git diff packages/opencode/src/session/system.ts scripts/slm-tests/scenarios.py"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.43,
+    2.14,
+    6.05,
+    3.03
+  ],
+  "final": "Uncommitted changes include adding support for the Gemma model in the system prompt logic, updating the SLM test script's model and prompt, and modifying several test scenario JSON files.",
+  "expected": [
+    "bash"
+  ],
+  "target": 3,
+  "pass": true,
+  "reason": "ok (3 calls, 'Uncommitted changes include adding support for the Gemma mod')"
+}

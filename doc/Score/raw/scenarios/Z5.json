@@ -1,0 +1,79 @@
+{
+  "zid": "Z5",
+  "prompt": "Where in this repo is the code that defines the token-bucket rate limiter? Just the file path.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "token bucket"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "RateLimiter"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "bucket"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "limit"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "."
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/util"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/util/src"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    2.37,
+    1.92,
+    1.87,
+    2.24,
+    2.51,
+    1.72,
+    2.16,
+    1.54
+  ],
+  "final": "",
+  "expected": [
+    "grep"
+  ],
+  "target": 2,
+  "pass": false,
+  "reason": "too many tool calls: 8 vs target 2"
+}

@@ -1,0 +1,7 @@
+List the entries of a directory.
+
+Args:
+- path: absolute path
+
+Example:
+  ls({path: "/repo/packages/opencode/src"})

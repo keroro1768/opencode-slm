@@ -1,0 +1,43 @@
+{
+  "zid": "Z10",
+  "prompt": "List files in this repo larger than 500 lines. Top 5 is enough.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "description": "List top 5 files larger than 500 lines.",
+        "command": "find . -type f -exec wc -l {} + | sort -rn | head -n 5"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "List top 5 files larger than 500 lines, excluding hidden directories.",
+        "command": "find . -type f -not -path '*/.*' -exec wc -l {} + | sort -rn | head -n 5"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "List top 5 files larger than 500 lines, excluding hidden directories and the 'total' line.",
+        "command": "find . -type f -not -path '*/.*' -exec wc -l {} + | grep -v \" total$\" | sort -rn | head -n 5"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    7.84,
+    5.28,
+    7.49,
+    10.37
+  ],
+  "final": "The top 5 files larger than 500 lines are:\n- `./packages/console/app/src/asset/lander/opencode-comparison-min.mp4` (65,585 lines)\n- `./packages/opencode/test/tool/fixtures/models-api.json` (65,179 lines)\n- `./packages/opencode/src/provider/models-snapshot.js` (61,474 lines)\n- `./packages/console/app/src/asset/lander/opencode-min.mp4` (40,220 lines)\n- `./packages/sdk/openapi.json` (12,840 lines)",
+  "expected": [
+    "bash"
+  ],
+  "target": 2,
+  "pass": true,
+  "reason": "ok (3 calls, 'The top 5 files larger than 500 lines are:\\n- `./packages/con')"
+}

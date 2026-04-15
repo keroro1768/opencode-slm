@@ -1,0 +1,7 @@
+Find files by path pattern.
+
+Args:
+- pattern: glob, e.g. "src/**/*.ts"
+
+Example:
+  glob({pattern: "packages/*/test/**/*.test.ts"})

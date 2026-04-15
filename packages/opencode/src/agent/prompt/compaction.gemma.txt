@@ -1,0 +1,17 @@
+Summarise the conversation so far.
+
+Output format (strict — no prose outside these sections):
+
+# Goal
+<one sentence describing what the user asked for>
+
+# Files touched
+<bullet list of absolute paths; or "none">
+
+# Open tasks
+<bullet list of pending work; or "none">
+
+Rules:
+- No quotes. No code blocks. No commentary.
+- Keep each bullet under one line.
+- If a section has nothing, write exactly: none

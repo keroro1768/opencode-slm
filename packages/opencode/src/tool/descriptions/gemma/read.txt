@@ -1,0 +1,9 @@
+Read a file by absolute path.
+
+Args:
+- file_path: absolute path
+
+Rule: always use an absolute path.
+
+Example:
+  read({file_path: "/repo/src/a.ts"})

@@ -1,0 +1,12 @@
+== L1.1 systemInstruction honored ==
+  PASS  L1.1
+== L4.1 native function calling ==
+  PASS  L4.1
+== L2.1 correct tool under ambiguity ==
+  PASS  L2.1
+== L4.4 multi-turn read after grep ==
+  PASS  L4.4
+== L4.3 thinkingBudget:0 expected to be rejected ==
+  PASS  L4.3-documented
+---
+live: 5/5

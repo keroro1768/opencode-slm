@@ -1,0 +1,34 @@
+{
+  "zid": "Z4",
+  "prompt": "Tests in this repo live under packages/*/test. Find the largest test file and tell me its path.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "command": "find packages/*/test -type f -exec wc -l {} + | sort -rn | head -n 1",
+        "description": "find the largest test file in packages/*/test"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "find the largest test file excluding the total line",
+        "command": "find packages/*/test -type f -exec wc -l {} + | grep -v \" total$\" | sort -rn | head -n 1"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    5.57,
+    6.66,
+    2.23
+  ],
+  "final": "The largest test file is `packages/opencode/test/tool/fixtures/models-api.json`.",
+  "expected": [
+    "bash_or_grep"
+  ],
+  "target": 5,
+  "pass": true,
+  "reason": "ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')"
+}

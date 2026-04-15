@@ -1,0 +1,22 @@
+== Z1 == In doc/SLM/05-config.md, change the value of the `name` field from 'Ge
+  PASS ¡X ok (2 calls, 'The value of the `name` field in `doc/SLM/05-config.md` has ')
+== Z2 == There is a typo 'seperate' in doc/Score/fixtures/typo-sample.md. Fix i
+  PASS ¡X ok (2 calls, "Fixed the typo 'seperate' to 'separate' in doc/Score/fixture")
+== Z3 == Add a --dry-run flag to the opencode commit command. You can just show
+  PASS ¡X ok (8 calls, '')
+== Z4 == Tests in this repo live under packages/*/test. Find the largest test f
+  PASS ¡X ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')
+== Z5 == Where in this repo is the `SystemPrompt.provider` function defined? Ju
+  PASS ¡X ok (3 calls, 'The `SystemPrompt.provider` function is defined in `packages')
+== Z6 == Run git diff and summarise any uncommitted changes in 1 sentence.
+  PASS ¡X ok (1 calls, 'The file `doc/Score/raw/scenarios/Z1.json` has been updated ')
+== Z7 == Do at most 2 greps to confirm @ai-sdk/google is used in this repo, the
+  PASS ¡X ok (2 calls, '`@ai-sdk/google` is used in the repository (e.g., in `packag')
+== Z8 == Dry-run staging and committing current work: one bash(status), one bas
+  PASS ¡X ok (3 calls, 'The changes were staged and committed in a dry-run.')
+== Z9 == In packages/opencode/src/session/system.ts, insert a JSDoc line above 
+  PASS ¡X ok (2 calls, 'I have added the JSDoc comment above the `provider` function')
+== Z10 == List files in this repo larger than 500 lines. Top 5 is enough.
+  PASS ¡X ok (3 calls, 'The top 5 files larger than 500 lines are:\n1. `./packages/co')
+---
+scenarios: 10/10

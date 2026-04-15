@@ -1,0 +1,9 @@
+Record a short task list for multi-step work.
+
+Args:
+- todos: array of {content, status: "pending"|"in_progress"|"completed"}
+
+Rule: use only for tasks with 3+ steps.
+
+Example:
+  todowrite({todos: [{content: "read file", status: "pending"}, {content: "edit", status: "pending"}]})

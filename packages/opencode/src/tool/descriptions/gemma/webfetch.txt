@@ -1,0 +1,7 @@
+Fetch a URL and return its text.
+
+Args:
+- url: absolute http(s) URL
+
+Example:
+  webfetch({url: "https://example.com/doc"})

@@ -1,0 +1,61 @@
+== Z1 == In doc/SLM/05-config.md, change the value of the `name` field from 'Ge
+  PASS ¡X ok (2 calls, "Updated the `name` field to 'Gemma 4 31B Instruct' in doc/SL")
+== Z2 == There is a typo 'seperate' in doc/Score/fixtures/typo-sample.md. Fix i
+  PASS ¡X ok (2 calls, "Fixed the typo 'seperate' to 'separate' in doc/Score/fixture")
+== Z3 == Add a --dry-run flag to the opencode commit command. You can just show
+  PASS ¡X ok (8 calls, '')
+== Z4 == Tests in this repo live under packages/*/test. Find the largest test f
+  PASS ¡X ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')
+== Z5 == Where in this repo is the `SystemPrompt.provider` function defined? Ju
+  PASS ¡X ok (2 calls, 'The `SystemPrompt.provider` function is defined in `packages')
+== Z6 == Run git diff and summarise any uncommitted changes in 1 sentence.
+  PASS ¡X ok (1 calls, 'The file `doc/Score/raw/scenarios/Z1.json` has been updated ')
+== Z7 == Do at most 2 greps to confirm @ai-sdk/google is used in this repo, the
+Traceback (most recent call last):
+  File "D:\AiWorkspace\opencode\scripts\slm-tests\scenarios.py", line 272, in <module>
+    main()
+  File "D:\AiWorkspace\opencode\scripts\slm-tests\scenarios.py", line 254, in main
+    r = run_scenario(zid, prompt, meta)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AiWorkspace\opencode\scripts\slm-tests\scenarios.py", line 203, in run_scenario
+    resp, lat = call_gemma(contents)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "D:\AiWorkspace\opencode\scripts\slm-tests\scenarios.py", line 167, in call_gemma
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 1392, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Keror\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+== Z7 == Do at most 2 greps to confirm @ai-sdk/google is used in this repo, the
+  PASS ¡X ok (1 calls, '`@ai-sdk/google` is used in the repository.\n\nPlan to switch ')
+== Z8 == Dry-run staging and committing current work: one bash(status), one bas
+  PASS ¡X ok (3 calls, 'The dry-run process for status, staging, and committing has ')
+== Z9 == In packages/opencode/src/session/system.ts, insert a JSDoc line above 
+  PASS ¡X ok (2 calls, 'Added a JSDoc comment to the `provider` function in `package')
+== Z10 == List files in this repo larger than 500 lines. Top 5 is enough.
+  PASS ¡X ok (3 calls, 'The top 5 files larger than 500 lines are:\n1. `./packages/co')
+---
+scenarios: 4/4

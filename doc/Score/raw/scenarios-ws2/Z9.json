@@ -1,0 +1,87 @@
+{
+  "zid": "Z9",
+  "prompt": "Add a one-line JSDoc comment `/** Returns the system prompt list for the given model. */` directly above the `provider` function in packages/opencode/src/session/system.ts. Show the edit.",
+  "tool_trace": [
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "packages/opencode/src/session/system.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "edit",
+      "args": {
+        "file_path": "packages/opencode/src/session/system.ts",
+        "old_string": "  export function provider(model: Provider.Model) {",
+        "new_string": "  /** Returns the system prompt list for the given model. */\n  export function provider(model: Provider.Model) {"
+      },
+      "ok": true
+    },
+    {
+      "tool": "edit",
+      "args": {
+        "old_string": "  export function provider(model: Provider.Model) {",
+        "file_path": "packages/opencode/src/session/system.ts",
+        "new_string": "  /** Returns the system prompt list for the given model. */\n  export function provider(model: Provider.Model) {"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "packages/opencode/src/session/system.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Add JSDoc comment using perl",
+        "command": "perl -i -pe 's/  export function provider\\(model: Provider\\.Model\\) \\{/  \\/\\*\\* Returns the system prompt list for the given model. \\*\\/\\n  export function provider(model: Provider.Model) {/g' packages/opencode/src/session/system.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/opencode/src/session"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "read file using cat",
+        "command": "cat packages/opencode/src/session/system.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Overwrite file using printf",
+        "command": "printf 'import { Ripgrep } from \"../file/ripgrep\"\\n\\nimport { Instance } from \"../project/instance\"\\n\\nimport PROMPT_ANTHROPIC from \"./prompt/anthropic.txt\"\\nimport PROMPT_DEFAULT from \"./prompt/default.txt\"\\nimport PROMPT_BEAST from \"./prompt/beast.txt\"\\nimport PROMPT_GEMINI from \"./prompt/gemini.txt\"\\nimport PROMPT_GEMMA from \"./prompt/gemma.txt\"\\nimport PROMPT_GPT from \"./prompt/gpt.txt\"\\nimport PROMPT_KIMI from \"./prompt/kimi.txt\"\\n\\nimport PROMPT_CODEX from \"./prompt/codex.txt\"\\nimport PROMPT_TRINITY from \"./prompt/trinity.txt\"\\nimport type { Provider } from \"@/provider/provider\"\\nimport type { Agent } from \"@/agent/agent\"\\nimport { Permission } from \"@/permission\"\\nimport { Skill } from \"@/skill\"\\n\\nexport namespace SystemPrompt {\\n  /** Returns the system prompt list for the given model. */\\n  export function provider(model: Provider.Model) {\\n    if (model.api.id.includes(\"gpt-4\") || model.api.id.includes(\"o1\") || model.api.id.includes(\"o3\"))\\n      return [PROMPT_BEAST]\\n    if (model.api.id.includes(\"gpt\")) {\\n      if (model.api.id.includes(\"codex\")) {\\n        return [PROMPT_CODEX]\\n      }\\n      return [PROMPT_GPT]\\n    }\\n    if (model.api.id.toLowerCase().includes(\"gemma\")) return [PROMPT_GEMMA]\\n    if (model.api.id.includes(\"gemini-\")) return [PROMPT_GEMINI]\\n    if (model.api.id.includes(\"claude\")) return [PROMPT_ANTHROPIC]\\n    if (model.api.id.toLowerCase().includes(\"trinity\")) return [PROMPT_TRINITY]\\n    if (model.api.id.toLowerCase().includes(\"kimi\")) return [PROMPT_KIMI]\\n    return [PROMPT_DEFAULT]\\n  }\\n\\n  export async function environment(model: Provider.Model) {\\n    const project = Instance.project\\n    return [\\n      [\\n        `You are powered by the model named ${model.api.id}. The exact model ID is ${model.providerID}/${model.api.id}`,\\n        `Here is some useful information about the environment you are running in:`,\\n        `<env>`,\\n        `  Working directory: ${Instance.directory}`,\\n        `  Workspace root folder: ${Instance.worktree}`,\\n        `  Is directory a git repo: ${project.vcs === \"git\" ? \"yes\" : \"no\"}`,\\n        `  Platform: ${process.platform}`,\\n        `  Today\\x27s date: ${new Date().toDateString()}`,\\n        `</env>`,\\n        `<directories>`,\\n        `  ${\\n          project.vcs === \"git\" && false\\n            ? await Ripgrep.tree({\\n                cwd: Instance.directory,\\n                limit: 50,\\n              })\\n            : \"\"\\n        }`,\\n        `</directories>`,\\n      ].join(\"\\\\n\"),\\n    ]\\n  }\\n\\n  export async function skills(agent: Agent.Info) {\\n    if (Permission.disabled([\"skill\"], agent.permission).has(\"skill\")) return\\n\\n    const list = await Skill.available(agent)\\n\\n    return [\\n      \"Skills provide specialized instructions and workflows for specific tasks.\",\\n      \"Use the skill tool to load a skill when a task matches its description.\",\\n      // the agents seem to ingest the information about skills a bit better if we present a more verbose\\n      // version of them here and a less verbose version in tool description, rather than vice versa.\\n      Skill.fmt(list, { verbose: true }),\\n    ].join(\"\\\\n\")\\n  }\\n}' > packages/opencode/src/session/system.ts"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    3.72,
+    4.18,
+    13.23,
+    3.03,
+    15.39,
+    7.13,
+    9.82,
+    36.57
+  ],
+  "final": "",
+  "expected": [
+    "read",
+    "edit"
+  ],
+  "target": 3,
+  "pass": false,
+  "reason": "too many tool calls: 8 vs target 3"
+}

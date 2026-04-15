@@ -1,0 +1,184 @@
+{
+  "passed": 9,
+  "total": 10,
+  "results": [
+    {
+      "zid": "Z1",
+      "pass": false,
+      "reason": "too many tool calls: 8 vs target 3",
+      "calls": 8,
+      "tool_seq": [
+        "read",
+        "edit",
+        "read",
+        "edit",
+        "bash",
+        "bash",
+        "bash",
+        "edit"
+      ],
+      "latencies": [
+        3.68,
+        5.66,
+        9.11,
+        5.79,
+        7.46,
+        10.19,
+        4.36,
+        11.02
+      ]
+    },
+    {
+      "zid": "Z2",
+      "pass": true,
+      "reason": "ok (2 calls, \"Fixed the typo 'seperate' to 'separate' in `doc/Score/fixtur\")",
+      "calls": 2,
+      "tool_seq": [
+        "read",
+        "edit"
+      ],
+      "latencies": [
+        3.71,
+        3.09,
+        2.16
+      ]
+    },
+    {
+      "zid": "Z3",
+      "pass": true,
+      "reason": "ok (8 calls, '')",
+      "calls": 8,
+      "tool_seq": [
+        "grep",
+        "ls",
+        "bash",
+        "grep",
+        "ls",
+        "ls",
+        "ls",
+        "ls"
+      ],
+      "latencies": [
+        6.52,
+        4.77,
+        3.43,
+        4.44,
+        3.23,
+        2.61,
+        1.76,
+        2.14
+      ]
+    },
+    {
+      "zid": "Z4",
+      "pass": true,
+      "reason": "ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        18.65,
+        6.14,
+        2.98
+      ]
+    },
+    {
+      "zid": "Z5",
+      "pass": true,
+      "reason": "ok (4 calls, 'The `SystemPrompt.provider` function is defined in `packages')",
+      "calls": 4,
+      "tool_seq": [
+        "grep",
+        "grep",
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        3.92,
+        3.97,
+        3.54,
+        2.86,
+        3.72
+      ]
+    },
+    {
+      "zid": "Z6",
+      "pass": true,
+      "reason": "ok (1 calls, 'The file `doc/Score/raw/scenarios/Z1.json` has been updated ')",
+      "calls": 1,
+      "tool_seq": [
+        "bash"
+      ],
+      "latencies": [
+        3.32,
+        2.81
+      ]
+    },
+    {
+      "zid": "Z7",
+      "pass": true,
+      "reason": "ok (3 calls, '`@ai-sdk/google` is confirmed as a dependency in `packages\\\\o')",
+      "calls": 3,
+      "tool_seq": [
+        "grep",
+        "grep",
+        "grep"
+      ],
+      "latencies": [
+        5.7,
+        6.83,
+        9.66,
+        8.39
+      ]
+    },
+    {
+      "zid": "Z8",
+      "pass": true,
+      "reason": "ok (3 calls, 'The current work has been staged and committed in a dry-run.')",
+      "calls": 3,
+      "tool_seq": [
+        "bash",
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        4.44,
+        9.25,
+        2.47,
+        5.42
+      ]
+    },
+    {
+      "zid": "Z9",
+      "pass": true,
+      "reason": "ok (2 calls, 'Added JSDoc to the `provider` function in `packages/opencode')",
+      "calls": 2,
+      "tool_seq": [
+        "read",
+        "edit"
+      ],
+      "latencies": [
+        3.42,
+        5.93,
+        12.38
+      ]
+    },
+    {
+      "zid": "Z10",
+      "pass": true,
+      "reason": "ok (2 calls, 'The top 5 largest files (by line count) are:\\n\\n1. `./packages')",
+      "calls": 2,
+      "tool_seq": [
+        "bash",
+        "bash"
+      ],
+      "latencies": [
+        25.39,
+        5.94,
+        26.52
+      ]
+    }
+  ]
+}

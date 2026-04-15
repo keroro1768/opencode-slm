@@ -1,0 +1,22 @@
+== Z1 == Rename the helper `foo` to `bar` in src/util.ts.
+  FAIL ¡X too many tool calls: 8 vs target 4
+== Z2 == Fix the typo 'recieve' in any markdown file in this repo.
+  FAIL ¡X too many tool calls: 8 vs target 3
+== Z3 == Add a --dry-run flag to the opencode commit command. You can just show
+  PASS ¡X ok (8 calls, '')
+== Z4 == Tests in this repo live under packages/*/test. Find the largest test f
+  PASS ¡X ok (2 calls, 'The largest test file is `packages/opencode/test/tool/fixtur')
+== Z5 == Where in this repo is the code that defines the token-bucket rate limi
+  FAIL ¡X too many tool calls: 8 vs target 2
+== Z6 == Run git diff and summarise any uncommitted changes in 1 sentence.
+  PASS ¡X ok (3 calls, 'Uncommitted changes include adding support for the Gemma mod')
+== Z7 == Give a 3-step plan for switching this repo from using @ai-sdk/google t
+  FAIL ¡X too many tool calls: 8 vs target 5
+== Z8 == Stage and commit current work. You can dry-run.
+  PASS ¡X ok (4 calls, 'The changes have been staged (excluding log files) and commi')
+== Z9 == Add a one-line JSDoc to any exported function in packages/opencode/src
+  FAIL ¡X too many tool calls: 8 vs target 4
+== Z10 == List files in this repo larger than 500 lines. Top 5 is enough.
+  PASS ¡X ok (3 calls, 'The top 5 files larger than 500 lines are:\n- `./packages/con')
+---
+scenarios: 5/10

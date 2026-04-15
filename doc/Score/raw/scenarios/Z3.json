@@ -1,0 +1,83 @@
+{
+  "zid": "Z3",
+  "prompt": "Add a --dry-run flag to the opencode commit command. You can just show the edit.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "commit"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "."
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "commit",
+        "glob": "packages/**/*"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "package.json"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "commit",
+        "glob": "packages/opencode/**/*"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/opencode/src"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/opencode/src/command"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/opencode/src/git"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    2.44,
+    2.3,
+    4.65,
+    2.35,
+    2.81,
+    2.15,
+    2.36,
+    1.87
+  ],
+  "final": "",
+  "expected": [
+    "glob_or_grep",
+    "read",
+    "edit"
+  ],
+  "target": 6,
+  "pass": true,
+  "reason": "ok (8 calls, '')"
+}

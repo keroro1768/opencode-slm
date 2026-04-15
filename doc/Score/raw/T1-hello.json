@@ -1,0 +1,34 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The user wants me to reply with exactly: \"ok\".\n\n    *   Input: \"Reply with exactly: ok\"\n    *   Desired Output: \"ok\"\n    *   Constraint: \"exactly\" (meaning no punctuation, no capitalization unless specified, no extra words).",
+            "thought": true
+          },
+          {
+            "text": "ok"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 5,
+    "candidatesTokenCount": 1,
+    "totalTokenCount": 64,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5
+      }
+    ],
+    "thoughtsTokenCount": 58
+  },
+  "modelVersion": "gemma-4-31b-it",
+  "responseId": "u3LeabuPFo-Cvr0Pmq-jsQ0"
+}

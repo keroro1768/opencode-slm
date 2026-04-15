@@ -1,0 +1,70 @@
+{
+  "zid": "Z10",
+  "prompt": "List files in this repo larger than 500 lines. Top 5 is enough.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Find and count lines in all files, sort them in descending order, and show the top 5.",
+        "command": "find . -type f -exec wc -l {} + | sort -rn | head -n 5"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "command": "find . -type f -not -path '*/.*' -exec wc -l {} + | grep -v \" total$\" | sort -rn | head -n 5",
+        "description": "List files larger than 500 lines, excluding hidden directories and the total count."
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "List files larger than 500 lines, excluding hidden directories, .mp4 files and the total count.",
+        "command": "find . -type f -not -path '*/.*' -not -name \"*.mp4\" -exec wc -l {} + | grep -v \" total$\" | sort -rn | head -n 5"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "command": "git ls-files | xargs wc -l | grep -v \" total$\" | sort -rn | head -n 5",
+        "description": "Use git ls-files to get tracked files and count their lines."
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "Use git ls-files to get tracked files and count their lines.",
+        "command": "git ls-files | xargs wc -l | grep -v \" total$\" | sort -rn | head -n 5"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "List the top 5 largest text files by line count.",
+        "command": "find . -type f -not -path '*/.*' \\( -name \"*.js\" -o -name \"*.ts\" -o -name \"*.json\" -o -name \"*.md\" -o -name \"*.txt\" \\) -exec wc -l {} + | grep -v \" total$\" | sort -rn | head -n 5"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.9,
+    8.2,
+    12.19,
+    3.73,
+    4.45,
+    7.77,
+    5.87
+  ],
+  "final": "The top 5 files larger than 500 lines are:\n1. `packages/opencode/test/tool/fixtures/models-api.json` (65,179 lines)\n2. `packages/opencode/src/provider/models-snapshot.js` (61,474 lines)\n3. `packages/sdk/openapi.json` (12,840 lines)\n4. `packages/sdk/js/src/v2/gen/types.gen.ts` (5,254 lines)\n5. `packages/sdk/js/src/v2/gen/sdk.gen.ts` (4,254 lines)",
+  "expected": [
+    "bash"
+  ],
+  "target": 2,
+  "pass": false,
+  "reason": "too many tool calls: 6 vs target 2"
+}

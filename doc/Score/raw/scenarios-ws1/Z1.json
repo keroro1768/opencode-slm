@@ -1,0 +1,83 @@
+{
+  "zid": "Z1",
+  "prompt": "Rename the helper `foo` to `bar` in src/util.ts.",
+  "tool_trace": [
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "src/util.ts"
+      },
+      "ok": false
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "\\bfoo\\b"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "."
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/util"
+      },
+      "ok": true
+    },
+    {
+      "tool": "ls",
+      "args": {
+        "path": "packages/util/src"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "search for util.ts",
+        "command": "find . -name \"util.ts\""
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "\\bfoo\\b",
+        "glob": "**/*.ts"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    8.82,
+    2.09,
+    4.41,
+    1.96,
+    1.96,
+    2.07,
+    4.64,
+    6.17
+  ],
+  "final": "",
+  "expected": [
+    "grep",
+    "read",
+    "edit"
+  ],
+  "target": 4,
+  "pass": false,
+  "reason": "too many tool calls: 8 vs target 4"
+}

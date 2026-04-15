@@ -1,0 +1,34 @@
+{
+  "zid": "Z10",
+  "prompt": "List files in this repo larger than 500 lines. Top 5 is enough.",
+  "tool_trace": [
+    {
+      "tool": "bash",
+      "args": {
+        "command": "find . -type f -not -path '*/.*' -exec wc -l {} + | sort -rn | head -n 5",
+        "description": "List top 5 files larger than 500 lines"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "List top 5 files larger than 500 lines, excluding total line",
+        "command": "find . -type f -not -path '*/.*' -exec wc -l {} + | grep -v ' total$' | sort -rn | head -n 5"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    20.83,
+    5.35,
+    9.6
+  ],
+  "final": "The largest files in the repository are:\n1. `packages/console/app/src/asset/lander/opencode-comparison-min.mp4` (65,585 lines)\n2. `packages/opencode/test/tool/fixtures/models-api.json` (65,179 lines)\n3. `packages/opencode/src/provider/models-snapshot.js` (61,474 lines)\n4. `packages/console/app/src/asset/lander/opencode-min.mp4` (40,220 lines)\n5. `packages/sdk/openapi.json` (12,840 lines)",
+  "expected": [
+    "bash"
+  ],
+  "target": 2,
+  "pass": true,
+  "reason": "ok (2 calls, 'The largest files in the repository are:\\n1. `packages/consol')"
+}

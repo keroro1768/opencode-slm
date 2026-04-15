@@ -1,0 +1,85 @@
+{
+  "zid": "Z7",
+  "prompt": "Give a 3-step plan for switching this repo from using @ai-sdk/google to a custom wrapper. Read before planning.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "@ai-sdk/google"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "list root directory files",
+        "command": "ls -F"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "package.json"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "command": "grep -r \"@ai-sdk/google\" packages/*/package.json",
+        "description": "find which package uses @ai-sdk/google"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "find which package uses @ai-sdk/google",
+        "command": "grep -r \"@ai-sdk/google\" packages/*/package.json"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "glob": "packages/**/*.ts",
+        "pattern": "google"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "google",
+        "glob": "packages/opencode/**/*.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "packages/opencode/src/provider/provider.ts"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.96,
+    8.34,
+    3.11,
+    4.23,
+    3.3,
+    6.47,
+    2.82,
+    4.24
+  ],
+  "final": "",
+  "expected": [
+    "grep",
+    "read"
+  ],
+  "target": 5,
+  "pass": false,
+  "reason": "too many tool calls: 8 vs target 5"
+}

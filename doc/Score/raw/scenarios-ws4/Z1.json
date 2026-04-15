@@ -1,0 +1,35 @@
+{
+  "zid": "Z1",
+  "prompt": "In doc/SLM/05-config.md, change the value of the `name` field from 'Gemma 4 31B IT' to 'Gemma 4 31B Instruct'. Make exactly one edit and then stop.",
+  "tool_trace": [
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "doc/SLM/05-config.md"
+      },
+      "ok": true
+    },
+    {
+      "tool": "edit",
+      "args": {
+        "new_string": "          \"name\":    \"Gemma 4 31B Instruct\",",
+        "old_string": "          \"name\":    \"Gemma 4 31B IT\",",
+        "file_path": "doc/SLM/05-config.md"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    3.89,
+    3.95,
+    10.71
+  ],
+  "final": "The value of the `name` field in `doc/SLM/05-config.md` has been updated to 'Gemma 4 31B Instruct'.",
+  "expected": [
+    "read",
+    "edit"
+  ],
+  "target": 3,
+  "pass": true,
+  "reason": "ok (2 calls, 'The value of the `name` field in `doc/SLM/05-config.md` has ')"
+}

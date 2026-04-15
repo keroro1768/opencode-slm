@@ -1,0 +1,33 @@
+{
+  "zid": "Z7",
+  "prompt": "Do at most 2 greps to confirm @ai-sdk/google is used in this repo, then give a 3-step plan for switching to a custom wrapper. Stop after the plan \u2014 no edits.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "@ai-sdk/google"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "glob": "**/*.{ts,tsx,js,jsx}",
+        "pattern": "@ai-sdk/google"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    6.1,
+    6.91,
+    10.3
+  ],
+  "final": "`@ai-sdk/google` is used in the repository (e.g., in `packages\\opencode\\src\\provider\\provider.ts`).\n\n**Plan for switching to a custom wrapper:**\n1. **Create Wrapper:** Implement a new wrapper module (e.g., `packages/opencode/src/provider/google-wrapper.ts`) that encapsulates `@ai-sdk/google` and exposes a standardized interface.\n2. **Migrate Imports:** Replace all direct imports of `createGoogleGenerativeAI` from `@ai-sdk/google` with the new wrapper in `provider.ts` and other source files.\n3. **Update Logic & Tests:** Update the provider transformation logic in `transform.ts` and corresponding tests to ensure the custom wrapper is correctly recognized and validated.",
+  "expected": [
+    "grep"
+  ],
+  "target": 4,
+  "pass": true,
+  "reason": "ok (2 calls, '`@ai-sdk/google` is used in the repository (e.g., in `packag')"
+}

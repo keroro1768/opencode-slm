@@ -1,0 +1,82 @@
+{
+  "zid": "Z5",
+  "prompt": "Where in this repo is the code that defines the token-bucket rate limiter? Just the file path.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "TokenBucket|RateLimiter"
+      },
+      "ok": true
+    },
+    {
+      "tool": "read",
+      "args": {
+        "file_path": "packages/console/app/src/routes/zen/util/rateLimiter.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "refill|capacity"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "gemma-guardrails\\.ts"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "command": "ls packages/opencode/src/provider/gemma-guardrails.ts",
+        "description": "check if gemma-guardrails.ts exists"
+      },
+      "ok": true
+    },
+    {
+      "tool": "bash",
+      "args": {
+        "description": "search for TokenBucket using rg",
+        "command": "rg \"TokenBucket\""
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "glob": "!doc/**",
+        "pattern": "refill"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "class TokenBucket"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.29,
+    5.39,
+    5.11,
+    7.78,
+    3.07,
+    4.53,
+    6.87,
+    2.35
+  ],
+  "final": "",
+  "expected": [
+    "grep"
+  ],
+  "target": 2,
+  "pass": false,
+  "reason": "too many tool calls: 8 vs target 2"
+}

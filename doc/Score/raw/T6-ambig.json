@@ -1,0 +1,42 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The user wants to rename \"foo\" to \"bar\" in the entire repository. This involves searching for all occurrences of \"foo\" and replacing them with \"bar\".\n\nI should first find all files that contain \"foo\". I can use `grep` for this.\nThen I will iterate through the files and use `edit` to replace \"foo\" with \"bar\".\n\nWait, `grep` returns matches. I need to be careful about case sensitivity and word boundaries, although the prompt just says \"foo\" to \"bar\".\n\nLet's start by searching for \"foo\".",
+            "thought": true
+          },
+          {
+            "functionCall": {
+              "name": "grep",
+              "args": {
+                "pattern": "foo"
+              },
+              "id": "qpqirwni"
+            },
+            "thoughtSignature": "EiYKJGUyNDgzMGE3LTVjZDYtNDJmZS05OThiLWVlNTM5ZTcyYjljMw=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0,
+      "finishMessage": "Model generated function call(s)."
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 161,
+    "candidatesTokenCount": 14,
+    "totalTokenCount": 296,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 161
+      }
+    ],
+    "thoughtsTokenCount": 121
+  },
+  "modelVersion": "gemma-4-31b-it",
+  "responseId": "WHTeaaqeD7HI0-kPl4bJiAg"
+}

@@ -1,0 +1,32 @@
+{
+  "zid": "Z5",
+  "prompt": "Where in this repo is the `SystemPrompt.provider` function defined? Just the file path.",
+  "tool_trace": [
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "SystemPrompt\\\\.provider"
+      },
+      "ok": true
+    },
+    {
+      "tool": "grep",
+      "args": {
+        "pattern": "SystemPrompt"
+      },
+      "ok": true
+    }
+  ],
+  "latencies": [
+    4.28,
+    3.39,
+    2.9
+  ],
+  "final": "It's in `packages/opencode/src/session/system.ts`.",
+  "expected": [
+    "grep"
+  ],
+  "target": 2,
+  "pass": true,
+  "reason": "ok (2 calls, \"It's in `packages/opencode/src/session/system.ts`.\")"
+}
